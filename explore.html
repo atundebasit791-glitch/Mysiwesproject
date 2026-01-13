@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>New York City Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <section class="sub-header">
+    <nav>
+      <h2><a>NYC</a></h2>
+      <div class="nav-links" id="navLinks">
+        <img src="img/xmark.svg" class="icons" onclick="hidemenu()">
+        <ul>
+          <li><a href="index.html">HOME</a></li>
+          <li><a href="about.html">ABOUT US</a></li>
+          <li><a href="explore.html">EXPLORE</a></li>
+          <li><a href="events_new.html">EVENTS</a></li>
+          <li><a href="plan-your-visit.html">PLAN YOUR VISIT</a></li>
+        </ul>
+      </div>
+      <img src="img/menu.svg" class="icons" onclick="showmenu()">
+    </nav>
+    <h1>Explore</h1>
+  </section>
+
+        <!-- Explore section -->
+          <section class="explore">
+            <h1>Where Will You Go First?</h1>
+            <p>Lorem ipsum dolor sit amet consecteur adipisicing elit.</p>
+            <div class="row">
+              <div class="explore-col">
+                <img src="img/Buildings.jpeg">
+                <h3>Buildings</h3>
+              </div>
+              
+              <div class="explore-col">
+                <img src="img/Bridge.jpg">
+                <h3>Bridge</h3>
+              </div>
+
+              <div class="explore-col">
+                <img src="img/metropolitan museum of art.jpg">
+                <h3>Museum of Art</h3>
+              </div>
+
+              <div class="explore-col">
+                <img src="img/central-park.jpg">
+                <h3>Central Park</h3>
+              </div>
+
+              <div class="explore-col">
+                <img src="img/empire state building.jpg">
+                <h3>Empire State Building</h3>
+              </div>
+
+              <div class="explore-col">
+                <img src="img/Description nyc.jpeg">
+                <h3>City Hall</h3>
+              </div>
+            </div>
+          </section>
+
+
+
+
+
+
+
+  <!-- footer section -->
+  <section class="footer">
+    <h4>About Us</h4>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+    <div class="footer-icons">
+      <img src="img/facebook.svg">
+      <img src="img/instagram.svg">
+      <img src="img/linkedin.svg">
+      <img src="img/twitter.svg">
+    </div>
+    <p>Made with love by <a href="">@Abdul-Basit</a></p>
+  </section>
+
+<!-- javascript for togglemenu -->
+  <script>
+    var navLinks=document.getElementById("navLinks");
+    function showmenu() {
+      navLinks.style.right="0";
+    }
+    function hidemenu() {
+      navLinks.style.right="-200px";
+    }
+  </script>
+</body>
+</html>
